@@ -7,8 +7,10 @@
   "data/plan_catalogue.json": "75b398dbf41e4918bff927976817b6b92dceda7c1aca67665a8f39c570a3e64a",
   "data/scalar_reference.json": "98cae1a8ad88dc8e60bdc856193e3390874111d825fb83051ce7b190c4316a57",
   "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
-  "README.md": "4fe7c33c3768b00d14d00ee6ad2082d7959f92a366d5034435348eebcb5cbd72",
+  "README.md": "fcda5f8e71c00a49fd5080f4a8316098ea1537c61074d3b223fc434a782e75c8",
   "reproduce.py": "5e1c8cfad05c851fb8e36d0cea242648d1c372244445d0d4f39ee82815ea6f26",
+  "reproducibility/matched-learning-evidence.zip": "346e0028929e01a49f36d9b6493164a2cf8d3ab3c4a6538704c12db4bcf46762",
+  "reproducibility/robust-optimization-certificates.zip": "2ddefb154928219c43d37ad5765af6de2baa15f5b544fd12b26dfc1b1d0a8a47",
   "requirements.txt": "8cc85da69d7cf2828f43ae30cb6b8965bfffb56b073549a4fb99a47542865470",
   "verify_diagonal.py": "64324c1c464644278c1c5d8f91a4038c1244a363e0efd944c516a4ddf9da5257"
 }
